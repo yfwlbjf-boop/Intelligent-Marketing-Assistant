@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chcp 65001)",
+      "Bash(dir /b)",
+      "Bash(code --list-extensions:*)",
+      "Bash(pip config set:*)",
+      "Bash(venvScriptspython.exe -m pip install --upgrade pip)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
